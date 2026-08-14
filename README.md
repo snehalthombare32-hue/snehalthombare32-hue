@@ -126,9 +126,9 @@ I am continuously learning, building projects and improving my problem-solving s
 
 ## 🤝 Let's Connect
 
-* 💼 LinkedIn: **Add your LinkedIn profile here**
-* 📧 Email: **Add your professional email here**
-* 🌐 Portfolio: **Add your portfolio link here**
+* 💼 LinkedIn: https://www.linkedin.com/in/snehal-thombare-641a24304?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* 📧 Email: snehalthombare32@gmail.com
+  
 
 ---
 
